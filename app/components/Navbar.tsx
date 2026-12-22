@@ -16,8 +16,12 @@ export default function Navbar() {
 
   // On first load, read saved preference
   useEffect(() => {
-    if (localStorage.getItem("theme") === "dark") setDarkMode(true);
-    setMounted(true);
+    const savedTheme = localStorage.getItem("theme");
+    const frame = requestAnimationFrame(() => {
+      if (savedTheme === "dark") setDarkMode(true);
+      setMounted(true);
+    });
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   // Whenever darkMode changes, apply it + save it
