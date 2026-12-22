@@ -11,16 +11,15 @@ export default function Home() {
         <h2 className="font-display text-4xl font-bold text-fg mb-8 flex items-center gap-3"><span className="h-8 w-1.5 rounded bg-signal" />About Me</h2>
         <div className="card p-8">
           <p className="text-lg text-muted leading-8">
-            Full-Stack Developer and Data Analyst with hands-on experience designing and building
-            data-driven web applications, automation systems, and interactive Power BI dashboards.
-            Skilled in Python, JavaScript, SQL, REST APIs, and Power BI, with a proven ability to
-            transform raw data and business requirements into functional, user-friendly digital
-            solutions. Experienced in end-to-end system development, workflow automation, and
-            technical support across training, manufacturing, and public-service contexts. Delivered
-            projects spanning deep learning-based sentiment analysis, mobile application development,
-            and Power BI reporting for training and operational analytics at MISDEC. Strong foundation
-            in problem-solving, debugging, and stakeholder coordination, with a passion for building
-            efficient, scalable, and user-centred solutions.
+            I am a software developer focused on PHP and Laravel. My work includes building
+            web applications, REST APIs, reporting workflows and database-backed tools for
+            day-to-day operations. I have also worked with Python, JavaScript, SQL and Power BI,
+            which helps me connect application features with data and reporting needs.
+          </p>
+          <p className="mt-5 text-lg text-muted leading-8">
+            My experience spans training, manufacturing and public-service environments. I
+            approach a project by understanding the current process, identifying the parts that
+            create friction, and building a straightforward solution that is easy to maintain.
           </p>
         </div>
       </section>
@@ -77,6 +76,20 @@ export default function Home() {
             </ul>
           </div>
 
+          <div className="card p-8 border-t-4" style={{ borderTopColor: "#ea580c" }}>
+            <h3 className="font-display text-xl font-semibold text-fg mb-1">
+              Personal Portfolio Website
+            </h3>
+            <p className="text-sm text-muted mb-4">Self Project</p>
+            <ul className="list-disc pl-5 marker:text-brand space-y-2 text-muted">
+              <li>Built this portfolio with Next.js, React, TypeScript, and Tailwind CSS to present my software development work and experience.</li>
+              <li>Configured a static export so the site can be deployed as portable HTML, CSS, and JavaScript without a Node.js server.</li>
+              <li>Added a responsive, role-focused homepage, persistent dark mode, keyboard focus states, and reduced-motion support.</li>
+              <li>Added canonical, Open Graph, Twitter, robots, and sitemap metadata for clearer search and link previews.</li>
+              <li>Added GitHub Actions checks for linting, static builds, and dependency audits, plus Vercel security headers for the deployed site.</li>
+            </ul>
+          </div>
+
           <div className="card p-8 border-t-4" style={{ borderTopColor: "#e11d48" }}>
             <h3 className="font-display text-xl font-semibold text-fg mb-1">
               Chat Phishing Detector
@@ -100,20 +113,6 @@ export default function Home() {
               <li>Implemented user authentication and CRUD operations using REST API for secure, reliable request management.</li>
               <li>Simplified the request submission and tracking process, streamlining the user journey from creation to completion.</li>
               <li>Delivered a mobile solution demonstrating full-stack mobile development, from backend API integration to front-end usability.</li>
-            </ul>
-          </div>
-
-                    <div className="card p-8 border-t-4" style={{ borderTopColor: "#ea580c" }}>
-            <h3 className="font-display text-xl font-semibold text-fg mb-1">
-              Personal Portfolio Website
-            </h3>
-            <p className="text-sm text-muted mb-4">Self Project</p>
-            <ul className="list-disc pl-5 marker:text-brand space-y-2 text-muted">
-              <li>Designed and built this portfolio from scratch using Next.js, React, and Tailwind CSS to showcase projects, work experience, and skills.</li>
-              <li>Implemented a fully responsive layout with reusable components (Navbar, Hero, section containers) for maintainable, scalable code.</li>
-              <li>Built a dark mode toggle with persisted user preference via localStorage, applying theme state across the entire site.</li>
-              <li>Structured all content sections into consistent card-based containers for a clean, organized reading experience.</li>
-              <li>Optimized image loading using Next.js Image component with responsive sizing for the profile photo.</li>
             </ul>
           </div>
 

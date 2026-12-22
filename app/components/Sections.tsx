@@ -1,6 +1,5 @@
 "use client";
 import { Icon } from "./Icons";
-import CopyButton from "./CopyButton";
 
 export function Sec({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
   return (
@@ -16,10 +15,10 @@ export function Sec({ id, title, children }: { id: string; title: string; childr
 
 /* ---------- SKILLS ---------- */
 const skillGroups = [
-  { t: "Programming Languages", i: "code", c: "#2563eb", items: ["Python", "Java", "PHP", "JavaScript"] },
-  { t: "Web Development", i: "globe", c: "#0d9488", items: ["HTML", "CSS", "REST API Basics", "React", "Next.js", "Tailwind CSS"] },
+  { t: "Programming Languages", i: "code", c: "#2563eb", items: ["PHP", "JavaScript", "Python", "Java"] },
+  { t: "Web Development", i: "globe", c: "#0d9488", items: ["Laravel", "Blade", "MVC", "REST APIs", "HTML", "CSS", "React", "Next.js", "Tailwind CSS"] },
   { t: "Data & Business Intelligence", i: "chart", c: "#d4a90a", items: ["SQL", "Microsoft Excel", "Power BI Dashboard Development", "Data Modelling", "Power Automate"] },
-  { t: "Tools & Platforms", i: "terminal", c: "#7c3aed", items: ["GitHub", "Visual Studio Code", "Android Studio", "Canva", "Google Workspace", "Microsoft Office"] },
+  { t: "Tools & Platforms", i: "terminal", c: "#7c3aed", items: ["Docker", "Portainer", "GitHub", "Visual Studio Code", "Android Studio", "Canva", "Google Workspace", "Microsoft Office"] },
   { t: "Soft Skills", i: "bulb", c: "#e11d48", items: ["Problem-solving", "Analytical thinking", "Teamwork", "Adaptability", "Communication", "Time management"] },
   { t: "Languages", i: "lang", c: "#059669", items: ["English (Fluent)", "Malay (Native)"] },
 ];
