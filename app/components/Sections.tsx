@@ -144,11 +144,11 @@ const contacts = [
 
 export function Contact() {
   return (
-    <section id="contact" className="scroll-mt-16 px-6 py-20">
-      <div className="hero-bg mx-auto max-w-5xl rounded-3xl p-8 text-white sm:p-12">
-        <div className="grid gap-10 md:grid-cols-5">
+    <section id="contact" className="scroll-mt-16 px-4 py-16 sm:px-6 sm:py-20">
+      <div className="hero-bg mx-auto w-full max-w-5xl overflow-hidden rounded-2xl p-5 text-white sm:rounded-3xl sm:p-8 md:p-12">
+        <div className="grid gap-8 md:grid-cols-5 md:gap-10">
           <div className="md:col-span-2">
-            <h2 className="font-display text-4xl font-bold">Let&rsquo;s work together</h2>
+            <h2 className="font-display text-3xl font-bold sm:text-4xl">Let&rsquo;s work together</h2>
             <p className="mt-4 leading-7 text-white/65">
               Have a data, dashboard or web project in mind? Send me a message and I will get back to you.
             </p>
@@ -169,19 +169,19 @@ export function Contact() {
               );
               const cls = "flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.05] p-3";
               return (
-                <li key={c.l} className="flex items-center gap-2">
+                <li key={c.l} className="flex min-w-0 items-center gap-2">
                   {c.h ? (
                     <a href={c.h} {...(c.h.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                      className={`${cls} flex-1 hover:bg-white/10`}>{inner}</a>
+                      className={`${cls} min-w-0 flex-1 hover:bg-white/10`}>{inner}</a>
                   ) : (
-                    <div className={`${cls} flex-1`}>{inner}</div>
+                    <div className={`${cls} min-w-0 flex-1`}>{inner}</div>
                   )}
                   {c.copy && (
                     <button
                       type="button"
                       aria-label="Copy email address"
                       onClick={() => void navigator.clipboard.writeText(c.v)}
-                      className="rounded-xl border border-white/10 bg-white/5 p-3 text-sm text-white hover:bg-white/10"
+                      className="shrink-0 rounded-xl border border-white/10 bg-white/5 p-3 text-sm text-white hover:bg-white/10"
                     >
                       Copy
                     </button>
