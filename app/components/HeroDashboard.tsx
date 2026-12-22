@@ -5,18 +5,14 @@ const kpis = [["4,000+", "Participant records"], ["2", "Internships"], ["6", "Ce
 
 export default function HeroDashboard() {
   return (
-    <div className="relative mx-auto w-full max-w-md lg:max-w-xl">
-      <div className="absolute -inset-8 rounded-[3rem] bg-brand/20 blur-3xl" aria-hidden="true" />
-      <div className="dashboard-shell relative rounded-[1.75rem] border border-white/15 bg-[#101c30]/90 p-4 shadow-2xl backdrop-blur-xl sm:p-5">
-        <div className="mb-5 flex items-center gap-1.5">
+    <div className="relative mx-auto w-full max-w-md">
+      <div className="dashboard-shell relative rounded-2xl border border-white/15 bg-[#101c30]/90 p-4 shadow-xl sm:p-5">
+        <div className="mb-4 flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
           <span className="ml-3 text-xs text-white/50">training-performance-dashboard</span>
-          <span className="ml-auto inline-flex items-center gap-1.5 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-2 py-1 text-[10px] font-semibold text-emerald-300">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            CONCEPT
-          </span>
+          <span className="ml-auto text-[10px] font-medium text-white/35">PROJECT PREVIEW</span>
         </div>
 
         <div className="mb-4 flex items-center gap-3 rounded-2xl border border-white/[0.06] bg-white/[0.07] p-3">
@@ -25,7 +21,7 @@ export default function HeroDashboard() {
           </div>
           <div className="min-w-0">
             <p className="truncate font-display font-semibold text-white">Lukman Norhakim Zainal</p>
-            <p className="text-xs text-white/60">Full-Stack Developer · Data Analyst</p>
+            <p className="text-xs text-white/60">PHP Laravel Developer</p>
           </div>
           <span className="ml-auto hidden rounded-full border border-white/10 px-2 py-1 text-[10px] text-white/45 sm:inline">2026</span>
         </div>
@@ -64,7 +60,7 @@ export default function HeroDashboard() {
           ))}
         </div>
       </div>
-      <p className="mt-4 text-center text-xs text-white/40">Interface concept based on my Power BI project</p>
+      <p className="mt-3 text-center text-xs text-white/40">A preview of my Power BI work</p>
     </div>
   );
 }

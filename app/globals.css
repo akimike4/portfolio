@@ -36,12 +36,10 @@ body { background: var(--page); color: var(--fg); }
     border: 1px solid var(--line);
     border-radius: 1rem;
     box-shadow: 0 1px 2px rgba(15,28,46,.04);
-    transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    transition: border-color .2s ease;
   }
   .card:hover {
-    transform: translateY(-2px);
-    border-color: color-mix(in srgb, var(--brand) 35%, var(--line));
-    box-shadow: 0 16px 40px rgba(15,28,46,.08);
+    border-color: color-mix(in srgb, var(--brand) 24%, var(--line));
   }
   /* experience timeline */
   .tl { border-left: 2px solid var(--line); padding-left: 1.5rem; }
@@ -56,40 +54,11 @@ body { background: var(--page); color: var(--fg); }
 /* Home page only: dotted "data grid" background */
 .hero-bg {
   background:
-    linear-gradient(120deg, rgba(37,99,235,.12), transparent 42%),
-    radial-gradient(60rem 30rem at 85% -10%, rgba(37,99,235,.35), transparent 60%),
-    radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px) 0 0 / 22px 22px,
+    radial-gradient(52rem 24rem at 90% -20%, rgba(37,99,235,.22), transparent 65%),
     var(--ink);
 }
-
-.hero-orb {
-  position: absolute;
-  border-radius: 999px;
-  filter: blur(90px);
-  pointer-events: none;
-}
-.hero-orb-one {
-  width: 22rem;
-  height: 22rem;
-  right: -8rem;
-  top: 10%;
-  background: rgba(37,99,235,.24);
-}
-.hero-orb-two {
-  width: 16rem;
-  height: 16rem;
-  left: 18%;
-  bottom: -8rem;
-  background: rgba(242,200,17,.12);
-}
-.hero-gradient-text {
-  background: linear-gradient(110deg, #ffffff 15%, #f2c811 82%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  color: transparent;
-}
 .dashboard-shell {
-  box-shadow: 0 32px 90px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.08);
+  box-shadow: 0 24px 60px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.06);
 }
 
 /* the one animated moment: dashboard bars grow on load */
@@ -97,8 +66,6 @@ body { background: var(--page); color: var(--fg); }
 .bar { transform-origin: bottom; animation: grow .9s cubic-bezier(.2,.8,.2,1) both; }
 @media (prefers-reduced-motion: reduce) {
   .bar { animation: none; }
-  .animate-ping { animation: none; }
   .card { transition: none; }
-  .card:hover { transform: none; }
   html { scroll-behavior: auto; }
 }

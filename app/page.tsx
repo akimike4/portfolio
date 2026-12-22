@@ -11,16 +11,15 @@ export default function Home() {
         <h2 className="font-display text-4xl font-bold text-fg mb-8 flex items-center gap-3"><span className="h-8 w-1.5 rounded bg-signal" />About Me</h2>
         <div className="card p-8">
           <p className="text-lg text-muted leading-8">
-            Full-Stack Developer and Data Analyst with hands-on experience designing and building
-            data-driven web applications, automation systems, and interactive Power BI dashboards.
-            Skilled in Python, JavaScript, SQL, REST APIs, and Power BI, with a proven ability to
-            transform raw data and business requirements into functional, user-friendly digital
-            solutions. Experienced in end-to-end system development, workflow automation, and
-            technical support across training, manufacturing, and public-service contexts. Delivered
-            projects spanning deep learning-based sentiment analysis, mobile application development,
-            and Power BI reporting for training and operational analytics at MISDEC. Strong foundation
-            in problem-solving, debugging, and stakeholder coordination, with a passion for building
-            efficient, scalable, and user-centred solutions.
+            I am a software developer focused on PHP and Laravel. My work includes building
+            web applications, REST APIs, reporting workflows and database-backed tools for
+            day-to-day operations. I have also worked with Python, JavaScript, SQL and Power BI,
+            which helps me connect application features with data and reporting needs.
+          </p>
+          <p className="mt-5 text-lg text-muted leading-8">
+            My experience spans training, manufacturing and public-service environments. I
+            approach a project by understanding the current process, identifying the parts that
+            create friction, and building a straightforward solution that is easy to maintain.
           </p>
         </div>
       </section>
